@@ -126,7 +126,7 @@ solr-osgi/
 | `pom.xml` | Parent POM: version properties, dependency management, plugin configuration |
 | `.mvn/extensions.xml` | Maven extensions: wagon-file, wagon-webdav, buildtime extension, profile-activator |
 | `logback-test.xml` | Logback configuration for test execution |
-| `solr-osgi-feature/src/main/feature/feature.xml` | Karaf feature template for bundle aggregation |
+| `solr-osgi-feature/src/main/features/solr-osgi-feature.xml` | Karaf feature template for bundle aggregation |
 | `override/etc/` | Karaf override configuration files |
 
 ## Development Environment
