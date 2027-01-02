@@ -1,0 +1,14 @@
+[
+  {
+    "path": "solr-osgi-example-configsets-dataimportNorthwind/src/main/resources/configsets/northwind/conf",
+    "reason": "Third-party files, not maintained here"
+  },
+  {
+    "path": "solr-osgi-example-configsets-exampleCollection/src/main/resources/configsets/exampleCollection/conf",
+    "reason": "Third-party files, not maintained here"
+  },
+  {
+    "path": "solr-osgi-http/src/main/resources",
+    "reason": "Third-party files, not maintained here"
+  }
+]
